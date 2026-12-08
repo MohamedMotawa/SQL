@@ -1,0 +1,16 @@
+-- **creating the data base**
+
+create database DWH
+
+-- **usaing the data base**
+
+use DWH
+
+-- **creating schemas**
+
+create schema  bronze;
+go 
+create schema  silver;
+go
+create schema  gold;
+go 
