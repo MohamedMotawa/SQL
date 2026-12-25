@@ -1,16 +1,17 @@
--- **creating the data base**
+CREATE TABLE branches (
+    branch_id   INT PRIMARY KEY,
+    branch_name VARCHAR(50)
+);
 
-create datawarehouse DWH
-
--- **usaing the data base**
-
-use DWH
-
--- **creating schemas**
-
-create schema  bronze;
-go 
-create schema  silver;
-go
-create schema  gold;
-go 
+CREATE TABLE employees (
+    employee_id INT PRIMARY KEY,
+    name        VARCHAR(50),
+    branch_id   INT,
+    job_title   VARCHAR(50),
+    hire_date   DATE,
+    finish_date DATE,
+    salary      INT,
+    status      VARCHAR(10),
+    country     VARCHAR(30),
+    gender      VARCHAR(10)
+);
