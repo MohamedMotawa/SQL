@@ -1,0 +1,63 @@
+select*
+from employees;
+
+-- 1 **List every distinct country, with no repeats.**
+
+select 
+	distinct country as country 
+from employees
+order by country;
+
+-- 2 **Show name and hire_date of employees hired in 2021 or later, newest first.**
+
+select 
+	name ,
+	hire_date 
+from employees
+where hire_date >= '2021-01-01'
+order by hire_date desc;
+
+-- 3 ** Show the Active employees whose job_title is Mason or Driver.**
+
+select 
+	name,
+	status,
+	job_title
+from employees
+where job_title in ('Mason', 'Driver') 
+	and status = 'Active';
+
+-- 4 **Show the employees whose name starts with M.**
+
+select
+	name
+from employees 
+ where name like 'M%';
+
+
+-- 5 ** show name and salary for salaries from 1000 to 1500 inclusive, sorted by salary, then by name when salaries tie.**
+
+select 
+	 name,
+	 salary
+from employees
+where salary between 1000 and 1500
+order by salary desc, name;
+
+--6 ** Show the employees with no country recorded.**
+
+select 
+	name,
+	country
+from employees
+where country is null;
+
+-- 7 **Show the 2nd, 3rd and 4th highest-paid employees, skipping the top one.**
+
+select 
+name,
+salary
+from employees
+order by salary desc 
+offset 1 row
+FETCH next 3 ROWS only;
