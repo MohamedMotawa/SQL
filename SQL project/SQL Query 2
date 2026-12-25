@@ -1,0 +1,78 @@
+select *
+from employees;
+
+-- 1 ** Number of employees per gender.**
+
+select 
+	gender,
+	count (name)as total_gender_numper
+from employees
+group by gender;
+
+-- 2 ** For each status: the employee count, the average salary (2 decimals) and the highest and lowest salary.** 
+
+
+select 
+	status,
+	count(employee_id) as total_numper, 
+	round (avg(salary),2) as average_salary,
+	max(salary) as height_salary,
+	min(salary) as lowest_salary
+from employees
+group by status;
+
+
+-- 3 ** Number of Active employees per country and removing NULLs, largest first.**
+
+select 
+	country,
+	count(employee_id) as total_employee,
+	status
+from employees
+where status = 'active'
+ AND country IS NOT NULL
+group by country,status
+order by total_employee desc
+
+
+-- 4 **For each job_title that has at least 2 employees: the count, the total salary and the average salary.**
+
+select 
+	job_title,
+	count(employee_id) as total_employees,
+	sum(salary) as total_salary,
+	avg(salary)as average_salary
+from employees 
+group by job_title
+having count(employee_id) >= 2
+order by total_salary desc;
+
+	
+-- 5 **Number of employees hired in each year, oldest year first.**
+
+
+select 
+	count (employee_id) as total_num ,
+	YEAR(hire_date) as hireig_year
+from employees
+group by YEAR(hire_date);
+
+
+-- 6 **One query with three columns: COUNT(*), COUNT(country) and COUNT(DISTINCT country)**
+	
+
+SELECT 
+	count (country) as total_rows_without_null,
+	count (*) as total_rows,
+	COUNT(DISTINCT country) as distinct_cuntry 
+from employees;
+
+-- 7 ** Number of employees who left, per branch_id. Show only branches that have leavers.**
+
+SELECT 
+	status,
+	count (employee_id) as totat_employees_left,
+	branch_id	
+from employees
+where status = 'left'
+group by branch_id,status;
