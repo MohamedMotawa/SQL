@@ -1,0 +1,25 @@
+INSERT INTO branches VALUES
+(1, 'Civil Projects'), (2, 'Marine Projects'), (3, 'Office'),
+(4, 'Fleet and Warehouse'), (5, 'Nitaqat'), (6, 'Alumco Projects');
+
+INSERT INTO employees VALUES
+(1,  'Ahmed Ali',      1, 'Mason',            '2019-03-10', NULL,         1100, 'Active', 'Pakistan',     'Male'),
+(2,  'Sara Khan',      3, 'Accountant',       '2021-06-01', NULL,         2500, 'Active', 'Egypt',        'Female'),
+(3,  'John Peter',     1, 'Carpenter',        '2018-01-15', '2022-09-30', 1300, 'Left',   'India',        'Male'),
+(4,  'Omar Hassan',    2, 'Security Guard',   '2020-11-20', NULL,         900,  'Active', 'Egypt',        'Male'),
+(5,  'Lina Saleh',     3, 'HR Officer',       '2022-02-14', NULL,         3000, 'Active', 'Saudi Arabia', 'Female'),
+(6,  'Ravi Kumar',     1, 'Mason',            '2017-07-05', '2021-12-31', 1150, 'Left',   'India',        'Male'),
+(7,  'Yusuf Ali',      2, 'Driver',           '2023-04-01', NULL,         1000, 'Active', 'Pakistan',     'Male'),
+(8,  'Mona Adel',      3, 'Data Analyst',     '2023-01-10', NULL,         2800, 'Active', 'Egypt',        'Female'),
+(9,  'Bilal Ahmed',    4, 'Driver',           '2019-08-20', NULL,         1050, 'Active', 'Pakistan',     'Male'),
+(10, 'Maria Santos',   3, 'Receptionist',     '2021-09-15', '2023-06-30', 1600, 'Left',   'Philippines',  'Female'),
+(11, 'Karim Nabil',    1, 'Steel Fixer',      '2020-05-03', NULL,         1100, 'Active', 'Egypt',        'Male'),
+(12, 'Imran Khan',     1, 'Mason',            '2016-02-11', NULL,         1200, 'Active', 'Pakistan',     'Male'),
+(13, 'Rajesh Nair',    4, 'Warehouse Keeper', '2018-10-01', '2023-12-31', 1250, 'Left',   'India',        'Male'),
+(14, 'Hana Mostafa',   3, 'Accountant',       '2020-03-22', NULL,         2600, 'Active', 'Egypt',        'Female'),
+(15, 'Faisal Qureshi', 2, 'Marine Engineer',  '2017-11-12', NULL,         3200, 'Active', 'Saudi Arabia', 'Male'),
+(16, 'Nadia Farouk',   3, 'HR Officer',       '2019-12-01', '2022-03-31', 2700, 'Left',   'Egypt',        'Female'),
+(17, 'Sunil Verma',    6, 'Carpenter',        '2015-06-18', '2020-05-31', 1250, 'Left',   'India',        'Male'),
+(18, 'Tariq Mahmood',  6, 'Mason',            '2016-09-09', '2021-08-31', 1150, 'Left',   'Pakistan',     'Male'),
+(19, 'Layla Hassan',   2, 'Admin Assistant',  '2024-01-15', NULL,         1400, 'Active', NULL,           'Female'),
+(20, 'Joseph Reyes',   4, 'Driver',           '2022-07-07', NULL,         1050, 'Active', 'Philippines',  'Male');
